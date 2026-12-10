@@ -1,0 +1,16 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #F5F7FA;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: #1E6FD9;
+  font-size: 48px;
+}
+
+p {
+  color: #555555;
+  font-size: 20px;
+}
